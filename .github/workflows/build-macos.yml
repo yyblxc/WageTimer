@@ -1,0 +1,42 @@
+# 在 GitHub 云端 macOS 上打包，无需本地苹果电脑。
+# 使用：把本仓库推送到 GitHub → Actions → 选本工作流 → Run workflow → 完成后在运行摘要里下载 Artifacts（zip）。
+
+name: Build macOS binary
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyInstaller
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "pyinstaller>=6.0"
+
+      - name: Build
+        run: |
+          python -m PyInstaller --noconfirm --clean WageTimer_mac.spec
+          chmod +x dist/WageTimer
+
+      - name: Zip for download
+        run: zip -9 WageTimer-macos.zip -j dist/WageTimer
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: WageTimer-macos-apple-silicon
+          path: WageTimer-macos.zip
+          if-no-files-found: error
