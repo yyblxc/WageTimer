@@ -3,8 +3,8 @@
 # 架构与当前 python3 一致（Apple Silicon 或 Intel）；需在对应 Mac 上各打一包才能双架构分发。
 
 a = Analysis(
-    ['desktop_main.py'],
-    pathex=[],
+    ['desktop/desktop_main.py'],
+    pathex=['desktop'],
     binaries=[],
     datas=[],
     hiddenimports=['wage_timer.calculator'],

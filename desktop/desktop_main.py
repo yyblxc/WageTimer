@@ -1,7 +1,7 @@
 """
 工资计时器：根据月薪、月工作天数、日工作小时计算每秒工资，并按经过时间实时累计。
-运行：python desktop_main.py
-打包：Windows 双击 build_exe.bat → dist/WageTimer.exe；Mac 见 build_mac.sh / GitHub Actions。Web 版在 web/；Vercel 使用根目录 package.json + vercel.json 部署静态站点（勿将根目录 main.py 名改回，以免触发 Vercel Python 检测）
+运行：在仓库根目录执行 python desktop/desktop_main.py
+打包：Windows 双击 build_exe.bat；Mac 见 build_mac.sh / GitHub Actions。Web：web/。桌面与测试代码在 desktop/ 子目录，避免 Vercel 将仓库误判为 Python 项目。
 """
 
 from __future__ import annotations

@@ -455,9 +455,11 @@
    'C:\\Program '
    'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\\Lib\\urllib\\parse.py',
    'PYMODULE'),
-  ('wage_timer', 'D:\\cursor\\gzjs\\wage_timer\\__init__.py', 'PYMODULE'),
+  ('wage_timer',
+   'D:\\cursor\\gzjs\\desktop\\wage_timer\\__init__.py',
+   'PYMODULE'),
   ('wage_timer.calculator',
-   'D:\\cursor\\gzjs\\wage_timer\\calculator.py',
+   'D:\\cursor\\gzjs\\desktop\\wage_timer\\calculator.py',
    'PYMODULE'),
   ('zipfile',
    'C:\\Program '

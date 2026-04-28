@@ -2,8 +2,8 @@
 
 
 a = Analysis(
-    ['desktop_main.py'],
-    pathex=[],
+    ['desktop/desktop_main.py'],
+    pathex=['desktop'],
     binaries=[],
     datas=[],
     hiddenimports=['wage_timer.calculator'],

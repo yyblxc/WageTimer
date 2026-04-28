@@ -1,15 +1,11 @@
+# 仅上传 web + Node 相关文件，减小包体；desktop 整目录排除（仍会在 Git 中存在但利于静态部署判定）
 dist/
 build/
 __pycache__/
 .pytest_cache/
 .vercel/
-
-# 桌面端与测试，不参与 Vercel 静态发布
-desktop_main.py
-wage_timer/
-tests/
-pytest.ini
+desktop/
+.github/
 *.spec
 build_exe.bat
 build_mac.sh
-.github/
