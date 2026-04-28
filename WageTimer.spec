@@ -2,7 +2,7 @@
 
 
 a = Analysis(
-    ['main.py'],
+    ['desktop_main.py'],
     pathex=[],
     binaries=[],
     datas=[],

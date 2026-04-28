@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>工资计时器</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <main class="wrap">
+        <h1>工资计时器</h1>
+        <section class="grid">
+            <label for="salary">月度工资（元）</label>
+            <input id="salary" type="text" inputmode="decimal" autocomplete="off" aria-label="月度工资">
+
+            <label for="days">月度工作天数</label>
+            <input id="days" type="text" inputmode="decimal" autocomplete="off" aria-label="月度工作天数">
+
+            <label for="hours">每天工作小时数</label>
+            <input id="hours" type="text" inputmode="decimal" autocomplete="off" aria-label="每天工作小时数">
+        </section>
+
+        <hr class="sep">
+
+        <div class="row">
+            <span class="label">每秒工资（元/秒）</span>
+            <span id="rate" class="value rate" aria-live="polite">—</span>
+        </div>
+        <div class="row">
+            <span class="label">累计金额（元）</span>
+            <span id="total" class="value total" aria-live="polite">0.000000</span>
+        </div>
+
+        <div class="btns">
+            <button type="button" id="btn-start">开始累计</button>
+            <button type="button" id="btn-pause">暂停</button>
+            <button type="button" id="btn-reset">重置</button>
+        </div>
+
+        <p class="hint">
+            说明：月薪 ÷ (月工作天数 × 日小时 × 3600) = 每秒工资。「开始累计」会按当前输入计算每秒工资并计时；数据仅在浏览器本地计算，不会上传。
+        </p>
+    </main>
+    <script type="module" src="./app.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "wage-timer",
+  "private": true,
+  "description": "Monorepo: desktop (Python) + static web (Vercel). Build is a no-op; output is web/.",
+  "scripts": {
+    "build": "node -e \"require('fs').accessSync('web/index.html'); console.log('static ok')\""
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

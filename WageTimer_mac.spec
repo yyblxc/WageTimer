@@ -3,7 +3,7 @@
 # 架构与当前 python3 一致（Apple Silicon 或 Intel）；需在对应 Mac 上各打一包才能双架构分发。
 
 a = Analysis(
-    ['main.py'],
+    ['desktop_main.py'],
     pathex=[],
     binaries=[],
     datas=[],
